@@ -46,6 +46,17 @@
     - ashishkumar901336@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: mufetch
+  visiblename: mufetch
+  version: 0.1.1
+  origversion: null
+  status: newest
+  summary: Neofetch-style CLI for music metadata with album art display
+  maintainers:
+    - ashishkumar901336@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: mufetch
   visiblename: mufetch
