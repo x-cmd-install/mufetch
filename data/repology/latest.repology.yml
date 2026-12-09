@@ -7,7 +7,7 @@
   status: newest
   summary: neofetch-style music cli
   maintainers:
-    - jamison@aur
+    - fallback-mnt-aur@repology
   licenses:
     - MIT
 - repo: homebrew
