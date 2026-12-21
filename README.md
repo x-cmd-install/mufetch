@@ -35,7 +35,7 @@ Total: **949** lines of code across **7** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 212 · **Forks**: 4 · **Open issues**: 1 · **Contributors**: 1
+- **Stars**: 213 · **Forks**: 4 · **Open issues**: 1 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **949** lines of code across **7** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2024-12-30 | 2 | 0 | 0 | 1 | 0 | 17 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2024-12-31 | 2 | 0 | 0 | 1 | 0 | 17 |
 
 ## Release assets
 
@@ -64,6 +64,15 @@ Total: **949** lines of code across **7** files in the top 5 languages.
 | [mufetch_windows_arm64.zip](https://github.com/ashish0kumar/mufetch/releases/download/v0.1.1/mufetch_windows_arm64.zip) | 2.8 MiB | `native/win/arm64` |
 | [mufetch_windows_x86_64.zip](https://github.com/ashish0kumar/mufetch/releases/download/v0.1.1/mufetch_windows_x86_64.zip) | 3.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/mufetch). **6** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.1.1` | ✅ latest |
+| Nix unstable | `0.1.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mufetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mufetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +82,4 @@ Install metadata for mufetch lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:58Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:27:21Z._
